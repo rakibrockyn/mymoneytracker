@@ -1,0 +1,6 @@
+{
+  "name": "MoneyTrack BD - Personal Finance Tracker",
+  "description": "Professional personal finance and budget tracker for Bangladesh. Track BDT (৳) cash, bKash, Nagad, bank accounts, debts, budgets, and savings goals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
